@@ -1,0 +1,1 @@
+AutoCaption assets repository
